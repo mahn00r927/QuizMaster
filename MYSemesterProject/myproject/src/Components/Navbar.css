@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  color: white;
+}
+#navbar {
+  margin-top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 12vh;
+  color: white;
+  padding: 0.5rem 1rem;
+  width: 100;
+}
+.fa 
+{
+  color: white;
+
+}
+.tag {
+  font-size: 2.3rem;
+  margin-right: 5rem;
+  margin-left: 13rem;
+  color: white;
+}
+
+
+.menu-btn {
+  display: none;
+  font-size: 2rem;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.Items {
+  display: flex;
+  gap: 5rem;
+}
+
+.Item {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.Item span {
+  margin-top: 0.3rem;
+  font-size: 1rem;
+  color: white;
+  text-align: center;
+}
+@media (max-width: 769px) {
+  .tag {
+    margin-left: 2rem;
+  }
+  .Items
+  {
+    gap: 2rem;
+  }
+}
+@media (min-width: 769px) and (max-width: 1008px) {
+  .tag {
+    margin-left: 2rem;
+  }
+  .Items
+  {
+    gap: 2rem;
+  }
+}
+@media (max-width: 768px) {
+
+
+  .menu-btn {
+    display: block;
+  }
+
+  .tag {
+    margin-left: 2rem;
+  }
+
+  .Items {
+    display: none;
+    flex-direction: column;
+    background-color: rgb(68, 70, 101);
+    width: 18%;
+    position: absolute;
+    top: 3rem;
+    right: 0;
+    padding: 0.3rem 0;
+    gap:1 rem;
+  }
+
+  .Items.show {
+    display: flex;
+  }
+
+  .Item {
+    padding: 0.5rem 1rem;
+    text-align: left;
+  }
+}
+.Item {
+  position: relative;
+  cursor: pointer;
+}
+
+.Item:hover::after {
+  content: attr(data-tooltip); 
+  position: absolute;
+  bottom: -30px; 
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  opacity: 1;
+  z-index: 1000;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.Item:hover {
+  color: #555; 
+}
+
+.Item:hover::after {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.2s ease-in-out;
+}

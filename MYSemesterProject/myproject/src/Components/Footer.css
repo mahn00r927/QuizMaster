@@ -1,0 +1,80 @@
+.foot {
+    margin-top: 8%;
+    height: auto; 
+    width: 100%;
+    text-align: center; 
+  }
+  
+  .copy {
+    color: white;
+    font-weight: 500;
+    margin-top: 10px;
+  }
+  
+  .images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; 
+    margin-top: 5px;
+  }
+  
+  .img {
+    height: 30px;
+    width: 30px;
+    margin: 5px;
+    border-radius: 50%;
+    display: inline-block;
+    transition: transform 0.2s ease-out;
+  }
+  
+  .img:hover {
+    transform: translateY(-10px);
+  }
+  
+  #facebook {
+    background-image: url('../Pic/fb.png');
+    background-size: cover;
+  }
+  
+  #linkedin {
+    background-image: url('../Pic/linkdin.png');
+    background-size: cover;
+  }
+  
+  #call {
+    background-image: url('../Pic/call2.png');
+    background-size: cover;
+  }
+  
+  #instagram {
+    background-image: url('../Pic/insta2.jpg');
+    background-size: cover;
+  }
+  
+  @media screen and (max-width: 768px) {
+    .foot {
+      margin-top: 10%;
+      padding: 10px;
+    }
+  
+    .img {
+      height: 30px; 
+      width: 30px;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+    .images {
+      margin-top: 10px; 
+    }
+  
+    .img {
+      margin: 3px; 
+    }
+  
+    .copy {
+      font-size: 20px; 
+    }
+  }
+  

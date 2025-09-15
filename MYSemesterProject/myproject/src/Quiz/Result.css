@@ -1,0 +1,104 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.report-container {
+  height: 230vh;
+  width: 60%;
+  color: white;
+  margin-left: 20%;
+  border: none;
+}
+h1 {
+  margin-top: 20px;
+}
+h2 {
+  margin-top: 20px;
+}
+#q {
+  margin-top: 30px;
+  line-height: 2;
+}
+#report_page {
+  height: 270vh;
+  width: 100;
+  background-image: url('../Pic/r.png');
+  background-size: cover;
+  border: 1px solid wheat;
+}
+li{
+    margin-top: 15px;
+    line-height: 1.5;
+}
+.retry
+{
+    height: 50px;
+    width: 120px;
+    border: none;
+    cursor:  pointer;
+    margin-top: 20px;
+    border-radius: 10px;
+    font-size: large;
+    font-weight: 700;
+    background-color: rgb(0, 0,54);
+    color: white;
+}
+.retry:hover
+{
+    transform: scale(1.1) translateY(-5px);
+}
+#exit
+{
+  margin-left: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  #report_page {
+    height: 320vh;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  #report_page {
+    height: 400vh;
+
+  }
+}
+.progress-circle {
+  width: 150px;
+  height: 150px;
+  margin: 20px auto;
+}
+
+@media screen and (max-width: 768px) {
+  .progress-circle {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .progress-circle {
+    width: 100px;
+    height: 100px;
+  }
+}
+#rating-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+#stars {
+  font-size: 45px;
+  color: gold;
+  cursor: pointer;
+}
+
+.star {
+  transition: color 0.3s ease;
+}
+
+.star.filled {
+  color: orange;
+}
